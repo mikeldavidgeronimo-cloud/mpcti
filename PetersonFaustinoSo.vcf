@@ -1,0 +1,18 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Peterson Faustino So;;;
+FN:Peterson Faustino So
+ORG:MAGNA PRIME CHEMICAL TECHNOLOGIES INC.
+ADR;TYPE=address: 057 Camangyanan Road, Camangyanan, Santa Maria, Bulacan
+TITLE:Training Officer
+TEL;TYPE=CELL:+639054793862
+TEL;TYPE=office,VOICE:(044) 793 0358
+TEL;TYPE=whatsapp:+639052493906
+X-SOCIALPROFILE;TYPE=wechat:SoPeterson2023
+EMAIL;TYPE=email:pso@magnaprime.com.ph
+URL;TYPE=website:magnaprime.com.ph
+ 
+KEY;TYPE=PGP;ENCODING=b:
+NOTE:
+UID:EnBizCard-100873110s
+END:VCARD
